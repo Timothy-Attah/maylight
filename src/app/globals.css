@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  .container-wide {
+    @apply mx-auto max-w-[1400px] px-5 lg:px-10;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* ─── Services card hover (Megawatts-style sequential rise) ─── */
+.service-card .service-icon {
+  bottom: 5.5rem;
+  transition: bottom 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.service-card:hover .service-icon {
+  bottom: calc(100% - 5.75rem);
+}
+
+.service-card .service-title {
+  bottom: 2rem;
+  transition: bottom 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.06s;
+}
+.service-card:hover .service-title {
+  bottom: calc(100% - 9rem);
+}
+
+.service-card .service-desc {
+  bottom: -45%;
+  opacity: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  transition:
+    bottom 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.12s,
+    opacity 0.5s ease 0.15s,
+    font-size 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.12s;
+}
+.service-card:hover .service-desc {
+  bottom: 1.75rem;
+  opacity: 1;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .service-card:hover .service-icon {
+    bottom: calc(100% - 5.25rem);
+  }
+  .service-card:hover .service-title {
+    bottom: calc(100% - 8.5rem);
+  }
+  .service-card:hover .service-desc {
+    font-size: 15px;
+  }
+}
