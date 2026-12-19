@@ -46,7 +46,7 @@ Open [http://localhost:3000](http://localhost:3000).
 - Generous spacing, subtle borders, soft shadows
 - Mobile-first responsive
 
-## CMS plan (later)
+<!-- ## CMS plan (later)
 
 Payload CMS 3 will live in the same repo. Collections planned:
 
@@ -55,4 +55,4 @@ Payload CMS 3 will live in the same repo. Collections planned:
 - Team members
 - Job listings
 - Pages / global content
-- Form submissions
+- Form submissions -->
