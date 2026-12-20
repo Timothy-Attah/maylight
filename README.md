@@ -38,13 +38,13 @@ Open [http://localhost:3000](http://localhost:3000).
 4. Wire contact form to API / email
 5. SEO polish, analytics, performance
 
-<!-- ## Design direction
+## Design direction
 
 - Clean, confident engineering aesthetic
 - Dark navy + solar amber accents
 - Strong typography hierarchy
 - Generous spacing, subtle borders, soft shadows
-- Mobile-first responsive -->
+- Mobile-first responsive
 
 <!-- ## CMS plan (later)
 
