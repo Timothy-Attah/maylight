@@ -54,5 +54,5 @@ Payload CMS 3 will live in the same repo. Collections planned:
 - News / Insights
 - Team members
 - Job listings
-- Pages / global content
+<!-- - Pages / global content -->
 <!-- - Form submissions -->
